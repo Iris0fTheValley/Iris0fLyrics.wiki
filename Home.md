@@ -5,7 +5,7 @@ Welcome to the Iris0fLyrics wiki!
 
 声明：本指南的基础加载与打轴部分基于原项目 amll-ttml-tool 扩展编写。
 
-1. 1. 基础准备：导入、编辑与打轴
+* 1. 基础准备：导入、编辑与打轴
 1.1 加载与编辑歌词
 导入：通过左上角菜单 文件 -> 打开歌词 加载文件。系统不仅支持 TTML 格式，也支持直接导入纯文本、LRC、YRC、Lyricify Syllable 等格式。
 
