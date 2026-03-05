@@ -154,6 +154,6 @@ Iris0fLyrics 引入了非侵入式的颜色标记语法。为了兼容底层数�
 
 排错建议：尝试在导出界面的顶部模板选项中选择“经典旧版：垂直滚动”模板再次导出。如果旧版能运行而新版不能，通常是你的参数输入存在非法字符或极端数值。
 
-提交反馈：请前往 GitHub 项目的 [[Issues 页面](https://www.google.com/search?q=https://github.com/Iris0fTheValley/Iris0fLyrics/issues)] 提交错误报告。为了帮助开发者快速定位问题，提交时请务必附上：你的 .ttml 工程文件、使用的 AE 版本号，以及 AE 弹出的具体错误提示截图。
+提交反馈：请前往 GitHub 项目的 [[Issues 页面](https://github.com/Iris0fTheValley/Iris0fLyrics/issues)] 提交错误报告。为了帮助开发者快速定位问题，提交时请务必附上：你的 .ttml 工程文件、使用的 AE 版本号，以及 AE 弹出的具体错误提示截图。
 
 注：本项目主要由个人开发者利用业余时间维护，大部分情况下可能无法提供即时的技术支持。但你的反馈依然极具价值，它能帮助我在未来的版本中修复缺陷，防止更多人遇到同样的问题。
